@@ -6,3 +6,4 @@ This repository contains my solutions and practice work from CS50.
 - C Programming
 - Algorithms
 - Problem Solving
+it's just a text for git
